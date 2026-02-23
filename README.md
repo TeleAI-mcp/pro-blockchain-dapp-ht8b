@@ -1,2 +1,3 @@
-# pro-blockchain-dapp-ht8b
-A blockchain decentralized application for modern development workflows
+# Pro Blockchain Dapp Ht8B
+
+A blockchain decentralized application for modern development workflows.
